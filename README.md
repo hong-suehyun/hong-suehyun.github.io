@@ -1,2 +1,2 @@
 # hong-suehyun.github.io
-Personal website
+Repository for personal website
